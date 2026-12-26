@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "id": "coinbutton",
+  "version": "${version}",
+  "name": "Coin Button",
+  "description": "Red button with its own local coin counter on the Essential wardrobe screen.",
+  "environment": "client",
+  "entrypoints": { "client": ["local.coinbutton.CoinButtonClient"] },
+  "depends": { "fabricloader": ">=0.18.4", "minecraft": "~26.3", "java": ">=25", "fabric-api": "*" }
+}
